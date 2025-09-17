@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+dagger_model_runner_example.egg-info/PKG-INFO
+dagger_model_runner_example.egg-info/SOURCES.txt
+dagger_model_runner_example.egg-info/dependency_links.txt
+dagger_model_runner_example.egg-info/requires.txt
+dagger_model_runner_example.egg-info/top_level.txt
